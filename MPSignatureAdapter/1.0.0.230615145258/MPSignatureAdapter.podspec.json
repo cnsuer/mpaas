@@ -15,7 +15,6 @@
   "preserve_paths": "MPSignatureAdapter.framework/*",
   "resources": "MPSignatureAdapter.framework/*.bundle",
   "dependencies": {
-    "SecurityGuardSDK": [],
     "APLog": []
   },
   "vendored_frameworks": "MPSignatureAdapter.framework",
