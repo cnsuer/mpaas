@@ -19,7 +19,10 @@
     "ContactsUI",
     "AddressBook"
   ],
-  "dependencies": {},
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": []
+  },
   "vendored_frameworks": "AriverContact.framework",
   "requires_arc": true,
   "xcconfig": {

@@ -20,6 +20,9 @@
     "bz2"
   ],
   "dependencies": {
+    "AriverApp": [],
+    "AriverKernel": [],
+    "AriverResource": [],
     "APLog": [],
     "mPaas": []
   },

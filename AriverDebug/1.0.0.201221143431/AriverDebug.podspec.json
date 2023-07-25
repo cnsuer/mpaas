@@ -20,7 +20,11 @@
     "Resources/*.bundle"
   ],
   "header_dir": "AriverDebug",
-  "dependencies": {},
+  "dependencies": {
+    "AriverApi": [],
+    "AriverRuntime": [],
+    "AriverWebSocket": []
+  },
   "vendored_frameworks": "AriverDebug.framework",
   "requires_arc": true,
   "xcconfig": {

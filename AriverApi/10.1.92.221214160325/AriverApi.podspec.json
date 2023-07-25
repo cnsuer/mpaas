@@ -16,7 +16,13 @@
   "exclude_files": "Classes/Exclude",
   "preserve_paths": "AriverApi.framework/*",
   "header_dir": "AriverApi",
-  "dependencies": {},
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverResource": [],
+    "AriverApp": [],
+    "AriverConfig": [],
+    "AriverRuntime": []
+  },
   "vendored_frameworks": "AriverApi.framework",
   "requires_arc": true,
   "xcconfig": {

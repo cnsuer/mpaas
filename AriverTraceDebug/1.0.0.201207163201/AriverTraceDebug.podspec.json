@@ -16,7 +16,12 @@
   "exclude_files": "Classes/Exclude",
   "preserve_paths": "AriverTraceDebug.framework/*",
   "header_dir": "AriverTraceDebug",
-  "dependencies": {},
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverWebSocket": [],
+    "AriverApi": []
+  },
   "vendored_frameworks": "AriverTraceDebug.framework",
   "requires_arc": true,
   "xcconfig": {

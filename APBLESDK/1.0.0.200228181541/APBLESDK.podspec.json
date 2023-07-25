@@ -18,9 +18,11 @@
     "APMobileNetwork": [],
     "APMobileFramework": [],
     "mPaas": [],
+    "NebulaSDK": [],
     "APLog": [],
     "APRemoteLogging": [],
-    "APConfig": []
+    "APConfig": [],
+    "Nebula": []
   },
   "vendored_frameworks": "APBLESDK.framework",
   "requires_arc": true,

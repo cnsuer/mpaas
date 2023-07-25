@@ -16,7 +16,11 @@
   "exclude_files": "Classes/Exclude",
   "preserve_paths": "AriverLogger.framework/*",
   "header_dir": "AriverLogger",
-  "dependencies": {},
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverResource": [],
+    "AriverApp": []
+  },
   "vendored_frameworks": "AriverLogger.framework",
   "requires_arc": true,
   "xcconfig": {
