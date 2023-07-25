@@ -14,9 +14,7 @@
   },
   "preserve_paths": "NebulaKernel.framework/*",
   "resources": "NebulaKernel.framework/*.bundle",
-  "dependencies": {
-    "NebulaPoseidon": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "NebulaKernel.framework",
   "requires_arc": true,
   "xcconfig": {

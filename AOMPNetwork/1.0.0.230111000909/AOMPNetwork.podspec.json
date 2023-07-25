@@ -16,13 +16,7 @@
   "resources": "AOMPNetwork.framework/*.bundle",
   "dependencies": {
     "APMobileNetwork": [],
-    "APMobileFramework": [],
-    "Nebula": [],
-    "NebulaPoseidon": [],
-    "NebulaSDK": [],
-    "NebulaConfig": [],
-    "NebulaNetwork": [],
-    "TinyappService": []
+    "APMobileFramework": []
   },
   "vendored_frameworks": "AOMPNetwork.framework",
   "requires_arc": true,

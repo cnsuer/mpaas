@@ -16,10 +16,7 @@
   "exclude_files": "Classes/Exclude",
   "preserve_paths": "AriverDeviceCore.framework/*",
   "header_dir": "AriverDeviceCore",
-  "dependencies": {
-    "AriverKernel": [],
-    "AriverApp": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverDeviceCore.framework",
   "requires_arc": true,
   "xcconfig": {

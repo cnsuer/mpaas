@@ -15,8 +15,6 @@
   "preserve_paths": "NebulaSDK.framework/*",
   "resources": "NebulaSDK.framework/*.bundle",
   "dependencies": {
-    "NebulaPoseidon": [],
-    "NebulaAppManager": [],
     "APLog": []
   },
   "vendored_frameworks": "NebulaSDK.framework",

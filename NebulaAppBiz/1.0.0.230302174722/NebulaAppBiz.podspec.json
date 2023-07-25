@@ -16,14 +16,11 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "NebulaSDK": [],
     "APConfig": [],
     "AntUI": [],
     "MPDataCenter": [],
     "MASSProxy": [],
     "APLog": [],
-    "Nebula": [],
-    "NebulaLogging": [],
     "mPaas": []
   },
   "vendored_frameworks": "NebulaAppBiz.framework",

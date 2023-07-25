@@ -20,11 +20,7 @@
     "Resources/*.bundle"
   ],
   "header_dir": "AriverRuntime",
-  "dependencies": {
-    "AriverApp": [],
-    "AriverConfig": [],
-    "AriverLogger": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverRuntime.framework",
   "requires_arc": true,
   "xcconfig": {

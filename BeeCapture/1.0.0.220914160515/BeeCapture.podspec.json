@@ -21,7 +21,6 @@
     "APRemoteLogging": [],
     "APLog": [],
     "APCommonUI": [],
-    "Nebula": [],
     "SPMTracker": []
   },
   "vendored_frameworks": "BeeCapture.framework",

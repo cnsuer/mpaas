@@ -15,9 +15,7 @@
   "preserve_paths": "Nebula.framework/*",
   "dependencies": {
     "APMobileFramework": [],
-    "APMobileNetwork": [],
-    "NebulaSDK": [],
-    "NebulaKernel": []
+    "APMobileNetwork": []
   },
   "vendored_frameworks": "Nebula.framework",
   "requires_arc": true,

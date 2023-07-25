@@ -14,14 +14,7 @@
   },
   "preserve_paths": "AriverMapComponent.framework/*",
   "resources": "AriverMapComponent.framework/*.bundle",
-  "dependencies": {
-    "AriverMap": [],
-    "AriverResource": [],
-    "AriverRuntime": [],
-    "AriverApp": [],
-    "NebulaSDK": [],
-    "NebulaTinyapp": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverMapComponent.framework",
   "requires_arc": true,
   "xcconfig": {

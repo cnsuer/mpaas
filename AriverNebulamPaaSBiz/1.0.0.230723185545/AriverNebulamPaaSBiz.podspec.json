@@ -14,9 +14,6 @@
   },
   "preserve_paths": "AriverNebulamPaaSBiz.framework/*",
   "dependencies": {
-    "AriverNebula": [],
-    "AriverNebulaSDK": [],
-    "AriverNebulaAppManager": [],
     "MPMpaaSService": []
   },
   "vendored_frameworks": "AriverNebulamPaaSBiz.framework",

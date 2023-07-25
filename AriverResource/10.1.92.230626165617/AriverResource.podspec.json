@@ -17,8 +17,6 @@
   "preserve_paths": "AriverResource.framework/*",
   "header_dir": "AriverResource",
   "dependencies": {
-    "AriverKernel": [],
-    "AriverConfig": [],
     "APMobileFramework": []
   },
   "vendored_frameworks": "AriverResource.framework",

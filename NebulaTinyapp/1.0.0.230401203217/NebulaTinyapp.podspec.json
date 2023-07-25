@@ -14,11 +14,7 @@
   },
   "preserve_paths": "NebulaTinyapp.framework/*",
   "resources": "NebulaTinyapp.framework/*.bundle",
-  "dependencies": {
-    "NebulaSDK": [],
-    "NebulaLogging": [],
-    "Nebula": []
-  },
+  "dependencies": {},
   "frameworks": "JavaScriptCore",
   "vendored_frameworks": "NebulaTinyapp.framework",
   "requires_arc": true,

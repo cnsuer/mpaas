@@ -13,11 +13,7 @@
     "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaTinyapp/1_0_0_230720210522.tar.gz"
   },
   "preserve_paths": "AriverNebulaTinyapp.framework/*",
-  "dependencies": {
-    "AriverNebulaSDK": [],
-    "AriverNebulaLogging": [],
-    "AriverRuntime": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverNebulaTinyapp.framework",
   "requires_arc": true,
   "xcconfig": {

@@ -24,8 +24,6 @@
     "MPDataCenter": [],
     "APLog": [],
     "mPaas": [],
-    "Nebula": [],
-    "NebulaBiz": [],
     "AntUI": []
   },
   "vendored_frameworks": "APMobileLBS.framework",

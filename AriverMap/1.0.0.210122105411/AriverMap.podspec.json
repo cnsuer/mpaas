@@ -15,8 +15,6 @@
   "preserve_paths": "AriverMap.framework/*",
   "resources": "AriverMap.framework/*.bundle",
   "dependencies": {
-    "AriverApp": [],
-    "AriverConfig": [],
     "SPMTracker": []
   },
   "vendored_frameworks": "AriverMap.framework",

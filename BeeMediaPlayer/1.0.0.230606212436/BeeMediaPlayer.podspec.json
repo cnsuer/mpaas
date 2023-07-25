@@ -18,11 +18,8 @@
     "APMobileNetwork": [],
     "APMobileFramework": [],
     "APConfig": [],
-    "NebulaSDK": [],
     "mPaas": [],
-    "APMultimedia": [],
-    "Nebula": [],
-    "NebulaHeader": []
+    "APMultimedia": []
   },
   "frameworks": [
     "MediaPlayer",

@@ -17,16 +17,11 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "AriverNebulaSDK": [],
     "APLongLinkService": [],
     "APConfig": [],
     "APLog": [],
-    "AriverNebula": [],
-    "AriverNebulaLogging": [],
-    "AriverResource": [],
     "AntUI": [],
-    "mPaas": [],
-    "NBInside": []
+    "mPaas": []
   },
   "vendored_frameworks": "AriverNebulaAppBiz.framework",
   "requires_arc": true,

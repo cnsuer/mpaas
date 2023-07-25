@@ -17,10 +17,7 @@
   "preserve_paths": "AriverApp.framework/*",
   "header_dir": "AriverApp",
   "frameworks": "CoreTelephony",
-  "dependencies": {
-    "AriverKernel": [],
-    "AriverResource": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverApp.framework",
   "requires_arc": true,
   "xcconfig": {

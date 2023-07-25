@@ -15,7 +15,6 @@
   "preserve_paths": "NebulaConfig.framework/*",
   "resources": "NebulaConfig.framework/*.bundle",
   "dependencies": {
-    "Nebula": [],
     "APMobileFramework": [],
     "APConfig": [],
     "mPaas": []

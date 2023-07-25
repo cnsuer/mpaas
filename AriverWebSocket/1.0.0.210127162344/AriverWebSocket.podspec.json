@@ -17,11 +17,6 @@
   "preserve_paths": "AriverWebSocket.framework/*",
   "header_dir": "AriverWebSocket",
   "dependencies": {
-    "AriverKernel": [],
-    "AriverConfig": [],
-    "AriverResource": [],
-    "AriverApp": [],
-    "AriverRuntime": [],
     "SocketRocket": []
   },
   "vendored_frameworks": "AriverWebSocket.framework",

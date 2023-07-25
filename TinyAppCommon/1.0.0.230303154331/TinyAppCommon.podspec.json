@@ -17,10 +17,7 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "Nebula": [],
     "APMultimedia": [],
-    "NebulaTinyapp": [],
-    "NebulaConfig": [],
     "mPaas": [],
     "AntUI": []
   },

@@ -14,10 +14,7 @@
   },
   "preserve_paths": "AriverNebulaAppManager.framework/*",
   "resources": "AriverNebulaAppManager.framework/*.bundle",
-  "dependencies": {
-    "NebulaResource": [],
-    "AriverResource": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverNebulaAppManager.framework",
   "requires_arc": true,
   "xcconfig": {

@@ -17,9 +17,6 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "Nebula": [],
-    "NebulaSDK": [],
-    "TinyAppCommon": [],
     "MPDataCenter": [],
     "mPaas": []
   },

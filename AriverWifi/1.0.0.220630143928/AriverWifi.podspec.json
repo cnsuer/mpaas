@@ -14,11 +14,7 @@
   },
   "preserve_paths": "AriverWifi.framework/*",
   "frameworks": "NetworkExtension",
-  "dependencies": {
-    "AriverKernel": [],
-    "AriverApp": [],
-    "AriverRuntime": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverWifi.framework",
   "requires_arc": true,
   "xcconfig": {

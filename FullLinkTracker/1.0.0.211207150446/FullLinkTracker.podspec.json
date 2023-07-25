@@ -22,8 +22,6 @@
     "mPaas": [],
     "APMobileNetwork": [],
     "AutoTracker": [],
-    "NebulaSDK": [],
-    "NebulaPoseidon": [],
     "SPMTracker": []
   },
   "vendored_frameworks": "FullLinkTracker.framework",

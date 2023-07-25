@@ -20,15 +20,9 @@
     "APLog": [],
     "APRemoteLogging": [],
     "mPaas": [],
-    "AriverNebula": [],
-    "AriverNebulaLogging": [],
-    "AriverResource": [],
-    "AriverApp": [],
     "MPDataCenter": [],
-    "AriverNebulaTinyapp": [],
     "AntUI": [],
-    "TinyTracker": [],
-    "AriverNebulamPaaSBiz": []
+    "TinyTracker": []
   },
   "vendored_frameworks": "NBInside.framework",
   "requires_arc": true,

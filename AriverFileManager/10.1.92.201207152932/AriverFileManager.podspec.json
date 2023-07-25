@@ -13,12 +13,7 @@
     "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverFileManager/10_1_92_201207152932.tar.gz"
   },
   "preserve_paths": "AriverFileManager.framework/*",
-  "dependencies": {
-    "AriverKernel": [],
-    "AriverApp": [],
-    "AriverApi": [],
-    "AriverResource": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverFileManager.framework",
   "requires_arc": true,
   "xcconfig": {

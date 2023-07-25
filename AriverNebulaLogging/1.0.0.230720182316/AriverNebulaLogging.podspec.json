@@ -17,16 +17,8 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "AriverNebula": [],
-    "AriverNebulaSDK": [],
-    "AriverNebulaConfig": [],
     "APRemoteLogging": [],
     "AutoTracker": [],
-    "AriverRuntime": [],
-    "AriverKernel": [],
-    "AriverApp": [],
-    "AriverResource": [],
-    "AriverLogger": [],
     "FullLinkTracker": []
   },
   "vendored_frameworks": "AriverNebulaLogging.framework",

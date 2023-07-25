@@ -23,9 +23,7 @@
     "APMultimedia": [],
     "AUBase": [],
     "APMBeauty": [],
-    "APMediaBasic": [],
-    "NebulaPoseidon": [],
-    "Nebula": []
+    "APMediaBasic": []
   },
   "vendored_frameworks": "APMVideo.framework",
   "requires_arc": true,

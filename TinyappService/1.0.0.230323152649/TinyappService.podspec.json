@@ -17,17 +17,9 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
-    "Nebula": [],
-    "NebulaAppBiz": [],
-    "TinyAppCommon": [],
-    "NebulaTinyAppDebug": [],
     "APRemoteLogging": [],
-    "NebulaBiz": [],
-    "NebulaSecurity": [],
-    "NebulaTinyapp": [],
     "APProtocolBuffers": [],
     "APConfig": [],
-    "NebulaSDKPlugins": [],
     "mPaas": []
   },
   "vendored_frameworks": "TinyappService.framework",

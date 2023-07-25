@@ -17,7 +17,6 @@
   "preserve_paths": "AriverRpc.framework/*",
   "header_dir": "AriverRpc",
   "dependencies": {
-    "AriverRuntime": [],
     "APMobileNetwork": [],
     "APProtocolBuffers": []
   },

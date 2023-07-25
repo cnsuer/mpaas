@@ -36,9 +36,7 @@
     "APMPlayer": [],
     "APMFile": [],
     "XMediaCoreBiz": [],
-    "APMAvif": [],
-    "NebulaPoseidon": [],
-    "Nebula": []
+    "APMAvif": []
   },
   "vendored_frameworks": "APMultimedia.framework",
   "requires_arc": true,

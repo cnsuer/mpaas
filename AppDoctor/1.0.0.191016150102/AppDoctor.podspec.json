@@ -15,13 +15,9 @@
   "preserve_paths": "AppDoctor.framework/*",
   "resources": "AppDoctor.framework/*.bundle",
   "dependencies": {
-    "MPNebulaAdapter": [],
     "APMobileFramework": [],
-    "Nebula": [],
     "APCommonUI": [],
     "APConfig": [],
-    "NebulaSDK": [],
-    "NebulaPoseidon": [],
     "MPDevHelper": []
   },
   "vendored_frameworks": "AppDoctor.framework",

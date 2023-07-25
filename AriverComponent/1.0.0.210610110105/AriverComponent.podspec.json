@@ -14,11 +14,7 @@
   },
   "preserve_paths": "AriverComponent.framework/*",
   "resources": "AriverComponent.framework/*.bundle",
-  "dependencies": {
-    "AriverKernel": [],
-    "AriverApp": [],
-    "AriverRuntime": []
-  },
+  "dependencies": {},
   "vendored_frameworks": "AriverComponent.framework",
   "requires_arc": true,
   "xcconfig": {
