@@ -19,7 +19,9 @@
     "APMobileFramework": [],
     "mPaas": [],
     "APMultimedia": [],
-    "AntUI": []
+    "AntUI": [],
+    "NebulaSDK": [],
+    "NebulaHeader": []
   },
   "vendored_frameworks": "BEEAudioUtil.framework",
   "requires_arc": true,
