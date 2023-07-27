@@ -19,7 +19,8 @@
     "APRemoteLogging": [],
     "mPaas": [],
     "APLog": [],
-    "APProtocolBuffers": []
+    "APProtocolBuffers": [],
+    "NebulaConfig": []
   },
   "vendored_frameworks": "MPMpaaSService.framework",
   "requires_arc": true,

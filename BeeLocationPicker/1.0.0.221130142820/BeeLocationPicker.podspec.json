@@ -22,6 +22,8 @@
     "AntUI": [],
     "APLog": [],
     "APRemoteLogging": [],
+    "Nebula": [],
+    "NebulaPoseidon": [],
     "APCommonUI": []
   },
   "vendored_frameworks": "BeeLocationPicker.framework",
