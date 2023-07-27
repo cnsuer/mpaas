@@ -15,11 +15,19 @@
   "preserve_paths": "AriverMPNebulaAdapter.framework/*",
   "resources": "AriverMPNebulaAdapter.framework/*.bundle",
   "dependencies": {
+    "AriverNebulaSDK": [],
+    "AriverNebulaAppManager": [],
+    "AriverNebulamPaaSBiz": [],
+    "AriverNebulaLogging": [],
     "mPaas": [],
     "APMobileNetwork": [],
     "AntUI": [],
     "APMobileFramework": [],
-    "APConfig": []
+    "AriverNebulaKernel": [],
+    "NebulaHeader": [],
+    "APConfig": [],
+    "NBInside": [],
+    "NebulaResource": []
   },
   "vendored_frameworks": "AriverMPNebulaAdapter.framework",
   "requires_arc": true,

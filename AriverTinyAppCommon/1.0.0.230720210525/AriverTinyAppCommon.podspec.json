@@ -17,6 +17,9 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
+    "AriverNebula": [],
+    "AriverNebulaTinyapp": [],
+    "AriverNebulaConfig": [],
     "mPaas": []
   },
   "vendored_frameworks": "AriverTinyAppCommon.framework",

@@ -14,7 +14,10 @@
   },
   "preserve_paths": "MPScanCodeAdapter.framework/*",
   "resources": "MPScanCodeAdapter.framework/*.bundle",
-  "dependencies": {},
+  "dependencies": {
+    "NebulaSDK": [],
+    "NebulaPoseidon": []
+  },
   "vendored_frameworks": "MPScanCodeAdapter.framework",
   "requires_arc": true,
   "xcconfig": {

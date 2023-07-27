@@ -17,6 +17,10 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
+    "Nebula": [],
+    "NebulaSDK": [],
+    "NebulaNetwork": [],
+    "TinyAppCommon": [],
     "AntUI": []
   },
   "vendored_frameworks": "NebulaTinyAppDebug.framework",

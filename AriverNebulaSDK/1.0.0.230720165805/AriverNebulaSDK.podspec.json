@@ -14,7 +14,11 @@
   },
   "preserve_paths": "AriverNebulaSDK.framework/*",
   "dependencies": {
-    "APMobileFramework": []
+    "APMobileFramework": [],
+    "AriverNebulaPoseidon": [],
+    "AriverNebulaAppManager": [],
+    "AriverKernel": [],
+    "AriverApp": []
   },
   "vendored_frameworks": "AriverNebulaSDK.framework",
   "requires_arc": true,

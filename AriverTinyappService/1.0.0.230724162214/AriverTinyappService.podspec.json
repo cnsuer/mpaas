@@ -17,9 +17,18 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
+    "AriverNebula": [],
+    "AriverNebulaBiz": [],
+    "AriverNebulaAppBiz": [],
+    "AriverNebulaSecurity": [],
+    "AriverNebulaTinyapp": [],
+    "AriverTinyAppCommon": [],
     "APProtocolBuffers": [],
     "APConfig": [],
     "SPMTracker": [],
+    "AriverDebug": [],
+    "AriverWebSocket": [],
+    "NebulaApp": [],
     "mPaas": [],
     "AntUI": []
   },

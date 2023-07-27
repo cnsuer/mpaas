@@ -16,10 +16,14 @@
   "dependencies": {
     "APMobileNetwork": [],
     "APMobileFramework": [],
+    "AriverNebulaSDK": [],
     "APCommonUI": [],
     "APRemoteLogging": [],
     "APMultimedia": [],
-    "APMVideo": []
+    "AriverNebulaAppBiz": [],
+    "AriverNebulaTinyapp": [],
+    "APMVideo": [],
+    "AriverTinyAppCommon": []
   },
   "vendored_frameworks": "NebulaPlugins.framework",
   "requires_arc": true,

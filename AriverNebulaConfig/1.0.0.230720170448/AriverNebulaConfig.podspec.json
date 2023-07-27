@@ -15,6 +15,7 @@
   "preserve_paths": "AriverNebulaConfig.framework/*",
   "resources": "AriverNebulaConfig.framework/*.bundle",
   "dependencies": {
+    "AriverNebula": [],
     "APMobileFramework": [],
     "APConfig": [],
     "mPaas": []

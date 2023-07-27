@@ -14,6 +14,7 @@
   },
   "preserve_paths": "NebulamPaaSBiz.framework/*",
   "dependencies": {
+    "NebulaSDK": [],
     "MPMpaaSService": []
   },
   "vendored_frameworks": "NebulamPaaSBiz.framework",

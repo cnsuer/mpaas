@@ -16,7 +16,11 @@
   "resources": "AOMPDevice.framework/*.bundle",
   "dependencies": {
     "APMobileNetwork": [],
-    "APMobileFramework": []
+    "APMobileFramework": [],
+    "NebulaSDK": [],
+    "NebulaPoseidon": [],
+    "NebulaKernel": [],
+    "TinyAppCommon": []
   },
   "vendored_frameworks": "AOMPDevice.framework",
   "frameworks": [

@@ -16,6 +16,7 @@
   "resources": "NebulaLogging.framework/*.bundle",
   "prefix_header_file": "NebulaLogging-prefix.h",
   "dependencies": {
+    "NebulaSDK": [],
     "APRemoteLogging": [],
     "AutoTracker": []
   },

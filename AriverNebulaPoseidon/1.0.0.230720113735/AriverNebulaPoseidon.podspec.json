@@ -15,6 +15,7 @@
   "preserve_paths": "AriverNebulaPoseidon.framework/*",
   "resources": "AriverNebulaPoseidon.framework/*.bundle",
   "dependencies": {
+    "AriverKernel": [],
     "APLog": []
   },
   "vendored_frameworks": "AriverNebulaPoseidon.framework",

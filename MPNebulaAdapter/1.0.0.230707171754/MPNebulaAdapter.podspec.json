@@ -15,11 +15,16 @@
   "preserve_paths": "MPNebulaAdapter.framework/*",
   "resources": "MPNebulaAdapter.framework/*.bundle",
   "dependencies": {
+    "NebulaSDK": [],
+    "NebulaAppManager": [],
     "NebulamPaaSBiz": [],
+    "NebulaLogging": [],
     "mPaas": [],
     "APMobileNetwork": [],
     "AntUI": [],
     "APMobileFramework": [],
+    "NebulaKernel": [],
+    "NebulaHeader": [],
     "APConfig": []
   },
   "vendored_frameworks": "MPNebulaAdapter.framework",

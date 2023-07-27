@@ -16,7 +16,13 @@
   "resources": "AriverNebulaSecurity.framework/*.bundle",
   "dependencies": {
     "APMobileNetwork": [],
+    "AriverNebula": [],
+    "AriverNebulaSDK": [],
+    "AriverApi": [],
+    "AriverSecurity": [],
+    "AriverNebulaAppBiz": [],
     "MPDataCenter": [],
+    "AriverNebulaConfig": [],
     "APProtocolBuffers": [],
     "APRemoteLogging": [],
     "mPaas": []

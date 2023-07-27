@@ -14,10 +14,18 @@
   },
   "preserve_paths": "NebulaEngine.framework/*",
   "dependencies": {
+    "AriverNebulaPoseidon": [],
     "APLog": [],
     "AntCube": [],
+    "AriverNebulaKernel": [],
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverNebulaAppManager": [],
+    "AriverNebulaSDK": [],
     "APMultimedia": [],
-    "APMVideo": []
+    "APMVideo": [],
+    "NBInside": [],
+    "NebulaApp": []
   },
   "vendored_frameworks": "NebulaEngine.framework",
   "requires_arc": true,
