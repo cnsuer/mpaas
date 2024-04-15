@@ -17,11 +17,11 @@
     "z.1.2.8"
   ],
   "dependencies": {
-    "MPLocalLoginSDK": [],
-    "MPVirtualNetOperatorSDK": [],
-    "ZolozMobileRPC": [],
-    "ZolozUtility": [],
-    "MPRemoteLogging": []
+    "MPLocalLoginSDK": "1.0.0.240321152424",
+    "MPVirtualNetOperatorSDK": "1.0.0.240306174427",
+    "ZolozMobileRPC": "1.0.0.220316184537",
+    "ZolozUtility": "1.0.0.221014160516",
+    "MPRemoteLogging": "1.3.1.230425140616"
   },
   "vendored_frameworks": "",
   "resources": "",
