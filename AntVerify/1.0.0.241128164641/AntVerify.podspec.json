@@ -30,18 +30,18 @@
   "vendored_frameworks": "",
   "resources": "",
   "dependencies": {
-    "AlipayVerifySDK": "1.0.0.241024113722",
-    "BioAuthAPI": "1.0.0.210506154224",
-    "ZolozIdentityManager": "1.0.0.240710162648",
-    "ZolozOpenPlatformBuild": "1.3.1.241226161145",
-    "ZolozSensorServices": "1.3.1.230425140616",
-    "ZolozUtility": "1.0.0.240710165527",
-    "BioAuthEngine": "1.3.1.240226204733",
-    "APBToygerFacade": "1.2.10.240226204733",
-    "ToygerService": "1.3.1.241128150706",
-    "OCRDetectSDKForTech": "1.0.0.220316184537",
-    "AliyunIdentityManager": "1.0.0.241125165839",
-    "ZolozMobileRPC": "1.0.0.220316184537"
+    "AlipayVerifySDK": [],
+    "ZolozOpenPlatformBuild": [],
+    "BioAuthEngine": [],
+    "BioAuthAPI": [],
+    "ZolozSensorServices": [],
+    "ZolozUtility": [],
+    "ZolozMobileRPC": [],
+    "ZolozIdentityManager": [],
+    "APBToygerFacade": [],
+    "ToygerService": [],
+    "OCRDetectSDKForTech": [],
+    "AliyunIdentityManager": []
   },
   "xcconfig": {
     "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AntVerify"
